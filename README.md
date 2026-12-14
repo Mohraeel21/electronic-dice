@@ -22,7 +22,6 @@ Embedded Systems course project. An Arduino Uno electronic dice, simulated on Wo
 
 ## Files
 - `sketch.ino`: main version (uses `delay()` for the animation)
-- `sketch_v2.ino`: alternative version (classes, non-blocking with `millis()`)
 - `diagram.json`: Wokwi circuit
 - `wokwi-project.txt`: link to the Wokwi project
 
