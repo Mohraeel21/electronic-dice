@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "author": "Mohraeel",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-7segment",
+      "id": "sev1",
+      "top": -170,
+      "left": 60,
+      "attrs": { "common": "cathode", "color": "red" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sev2",
+      "top": -170,
+      "left": 180,
+      "attrs": { "common": "cathode", "color": "red" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnRoll",
+      "top": 246.2,
+      "left": 57.6,
+      "attrs": { "color": "green", "label": "ROLL" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnMode",
+      "top": 250,
+      "left": 180,
+      "attrs": { "color": "blue", "label": "MODE" }
+    }
+  ],
+  "connections": [
+    [ "uno:2", "sev1:A", "green", [] ],
+    [ "uno:3", "sev1:B", "green", [] ],
+    [ "uno:4", "sev1:C", "green", [] ],
+    [ "uno:5", "sev1:D", "green", [] ],
+    [ "uno:6", "sev1:E", "green", [] ],
+    [ "uno:7", "sev1:F", "green", [] ],
+    [ "uno:8", "sev1:G", "green", [] ],
+    [ "uno:9", "sev2:A", "orange", [] ],
+    [ "uno:10", "sev2:B", "orange", [] ],
+    [ "uno:11", "sev2:C", "orange", [] ],
+    [ "uno:12", "sev2:D", "orange", [] ],
+    [ "uno:13", "sev2:E", "orange", [] ],
+    [ "uno:A0", "sev2:F", "orange", [] ],
+    [ "uno:A1", "sev2:G", "orange", [] ],
+    [ "uno:GND.1", "sev1:COM.1", "black", [] ],
+    [ "uno:GND.1", "sev2:COM.1", "black", [] ],
+    [ "uno:A2", "btnRoll:1.l", "green", [] ],
+    [ "uno:GND.2", "btnRoll:2.l", "black", [] ],
+    [ "uno:A3", "btnMode:1.l", "blue", [] ],
+    [ "uno:GND.2", "btnMode:2.l", "black", [] ]
+  ],
+  "dependencies": {}
+}
